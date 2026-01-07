@@ -3,13 +3,13 @@ package model.cliente;
 import java.time.LocalDate;
 import java.time.Period;
 
-public class ClientePessoaFisica extends Cliente {
+public class PessoaFisica extends Cliente {
 
     private final String cpf;
     private final LocalDate dataNascimento;
 
-    protected ClientePessoaFisica(String nomeCompleto, String cpf, LocalDate dataNascimento) {
-        super(nomeCompleto);
+    protected PessoaFisica(Long id, String nomeCompleto, String cpf, LocalDate dataNascimento) {
+        super(id, nomeCompleto);
 
         if (cpf == null || cpf.isBlank()) {
             throw new IllegalArgumentException("CPF é obrigatório");
